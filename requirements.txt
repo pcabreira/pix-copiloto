@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic>=2
+scikit-learn
+langgraph
+langchain-openai
+mcp>=2,<3
+pytest
